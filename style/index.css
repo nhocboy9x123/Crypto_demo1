@@ -1,0 +1,31 @@
+body {
+    background-color: #151931;
+    color: white;
+}
+
+.tex-garadient {
+    background: linear-gradient(to right, red, blue);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.button-gardient{
+    background: linear-gradient(to right, rgb(20, 16, 218), rgb(230, 208, 12));
+    padding: 1rem 2 rem;
+    color: white;
+    border-radius: 2rem;
+}
+.list > div {
+    background-color: #8080802e;
+    border-radius: 1rem;
+    border: none;
+}
+
+.flatform_content ul li button[aria-selected="true"]{
+    border-color: rgb(206, 14, 245);
+    color: rgb(62, 238, 8);
+}
+.flatform_content ul li button[aria-selected="flase"]{
+    border-color: white;
+    color: gray;
+}
